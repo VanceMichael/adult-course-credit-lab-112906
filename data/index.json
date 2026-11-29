@@ -1,0 +1,60 @@
+{
+  "attendance": {
+    "description": "academy 为出证校，sessionKey 来自课程共同标识，不随出证机构变更",
+    "fields": {
+      "id": null,
+      "learner": null,
+      "academy": null,
+      "sessionKey": null,
+      "course": null,
+      "category": null,
+      "minutes": null,
+      "revision": null,
+      "taughtBy": null
+    }
+  },
+  "exams": {
+    "description": "机构诊断结论及适用能力，score 为百分数",
+    "fields": {
+      "id": null,
+      "learner": null,
+      "academy": null,
+      "skill": null,
+      "score": null,
+      "course": null
+    }
+  },
+  "programs": {
+    "description": "入班要求及可受理的既有课程版本",
+    "fields": {
+      "id": null,
+      "fromCourse": null,
+      "term": null,
+      "writingMin": null,
+      "liveMin": null,
+      "minOralExam": null,
+      "crossUse": null
+    }
+  },
+  "classes": {
+    "description": "真实组合席位按普通和辅导分别登记",
+    "fields": {
+      "id": null,
+      "program": "programs",
+      "session": null,
+      "ordinary": null,
+      "oral": null
+    }
+  },
+  "learning": {
+    "description": "目标课堂已经发生的教学事实，以真实到课和教学组件记",
+    "fields": {
+      "id": null,
+      "learner": null,
+      "class": "classes",
+      "training": null,
+      "at": null,
+      "fact": null
+    }
+  }
+}

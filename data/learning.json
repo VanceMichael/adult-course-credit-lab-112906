@@ -1,0 +1,26 @@
+[
+  {
+    "id": "learn-a",
+    "learner": "person-a",
+    "class": "class-1",
+    "training": "discussion-1",
+    "at": "2026-12-05",
+    "fact": "completed"
+  },
+  {
+    "id": "learn-b",
+    "learner": "person-a",
+    "class": "class-1",
+    "training": "dialogue-2",
+    "at": "2026-12-12",
+    "fact": "scheduled"
+  },
+  {
+    "id": "learn-c",
+    "learner": "person-b",
+    "class": "class-1",
+    "training": "dialogue-2",
+    "at": "2026-12-12",
+    "fact": "assigned"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "class-1",
+    "program": "entry-c",
+    "session": "monday-am",
+    "ordinary": 7,
+    "oral": 1
+  },
+  {
+    "id": "class-2",
+    "program": "entry-d",
+    "session": "thursday-pm",
+    "ordinary": 8,
+    "oral": 2
+  },
+  {
+    "id": "class-3",
+    "program": "entry-c",
+    "session": "saturday-am",
+    "ordinary": 7,
+    "oral": 2
+  }
+]

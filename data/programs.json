@@ -1,0 +1,20 @@
+[
+  {
+    "id": "entry-c",
+    "fromCourse": "foundation-3",
+    "term": "winter",
+    "writingMin": 240,
+    "liveMin": 160,
+    "minOralExam": 70,
+    "crossUse": false
+  },
+  {
+    "id": "entry-d",
+    "fromCourse": "foundation-3",
+    "term": "spring",
+    "writingMin": 180,
+    "liveMin": 150,
+    "minOralExam": 70,
+    "crossUse": true
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "credit-a",
+    "learner": "person-a",
+    "academy": "school-q",
+    "sessionKey": "shared-37",
+    "course": "foundation-3",
+    "category": "conversation",
+    "minutes": 180,
+    "revision": 1,
+    "taughtBy": "school-q"
+  },
+  {
+    "id": "credit-b",
+    "learner": "person-a",
+    "academy": "school-v",
+    "sessionKey": "shared-37",
+    "course": "foundation-3",
+    "category": "conversation",
+    "minutes": 180,
+    "revision": 1,
+    "taughtBy": "school-q"
+  },
+  {
+    "id": "credit-c",
+    "learner": "person-a",
+    "academy": "school-v",
+    "sessionKey": "writing-19",
+    "course": "foundation-3",
+    "category": "writing",
+    "minutes": 360,
+    "revision": 1,
+    "taughtBy": "school-v"
+  },
+  {
+    "id": "credit-d",
+    "learner": "person-a",
+    "academy": "school-q",
+    "sessionKey": "shared-37",
+    "course": "foundation-3",
+    "category": "conversation",
+    "minutes": 80,
+    "revision": 2,
+    "taughtBy": "school-q"
+  }
+]

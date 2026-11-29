@@ -1,0 +1,18 @@
+[
+  {
+    "id": "exam-a",
+    "learner": "person-a",
+    "academy": "school-q",
+    "skill": "conversation",
+    "score": 75,
+    "course": "foundation-3"
+  },
+  {
+    "id": "exam-b",
+    "learner": "person-a",
+    "academy": "school-v",
+    "skill": "writing",
+    "score": 92,
+    "course": "foundation-3"
+  }
+]
